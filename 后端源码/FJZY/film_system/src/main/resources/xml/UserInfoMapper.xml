@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.film.filmservice.mapper.UserInfoMapper">
+
+    <!--查询某一天注册人数-->
+    <select id="countRegisterDay" resultType="java.lang.Integer">
+        SELECT COUNT(*) FROM user_info uc
+        WHERE DATE(uc.register_date)=#{day}
+    </select>
+    <select id="selectRecentRegisterTrend" resultType="java.util.HashMap">
+        SELECT
+            DATE_FORMAT(create_time, '%Y-%m') as month,
+        COUNT(*) as count
+        FROM user_info
+        WHERE create_time >= #{startTime}
+          AND create_time &lt;= #{endTime}
+        GROUP BY DATE_FORMAT(create_time, '%Y-%m')
+        ORDER BY month ASC
+    </select>
+</mapper>

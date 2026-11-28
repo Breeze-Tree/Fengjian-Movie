@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/FJZY.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/FJZY.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/infrastructure/api_gateway/api_gateway.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/infrastructure/api_gateway/api_gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/film_cms/film_cms.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/film_cms/film_cms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/film_common/film_common.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/film_common/film_common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/film_service_acl/film_service_acl.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/film_service_acl/film_service_acl.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/film_system/film_system.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/film_system/film_system.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/infrastructure/infrastructure.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/infrastructure/infrastructure.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/movie_statistics/movie_statistics.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/movie_statistics/movie_statistics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/movie_ucenter/movie_ucenter.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/movie_ucenter/movie_ucenter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/后端源码/FJZY/service_ucenter/service_ucenter.iml" filepath="$PROJECT_DIR$/后端源码/FJZY/service_ucenter/service_ucenter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/“风间逐影” 电影网站源码.iml" filepath="$PROJECT_DIR$/.idea/“风间逐影” 电影网站源码.iml" />
+    </modules>
+  </component>
+</project>

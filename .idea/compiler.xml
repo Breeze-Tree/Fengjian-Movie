@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="film_cms" />
+        <module name="film_system" />
+        <module name="film_common" />
+        <module name="movie_statistics" />
+        <module name="service_ucenter" />
+        <module name="api_gateway" />
+        <module name="film_service_acl" />
+        <module name="movie_ucenter" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="api_gateway" target="1.8" />
+      <module name="film_cms" target="1.8" />
+      <module name="film_common" target="1.8" />
+      <module name="film_service_acl" target="1.8" />
+      <module name="film_system" target="1.8" />
+      <module name="FJZY" target="1.8" />
+      <module name="infrastructure" target="1.8" />
+      <module name="movie-ucenter" target="1.8" />
+      <module name="movie_statistics" target="1.8" />
+      <module name="movie_ucenter" target="1.8" />
+      <module name="service_ucenter" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="api_gateway" options="-parameters" />
+      <module name="film_cms" options="-parameters" />
+      <module name="film_common" options="-parameters" />
+      <module name="film_service_acl" options="-parameters" />
+      <module name="film_system" options="-parameters" />
+      <module name="infrastructure" options="-parameters" />
+      <module name="movie-ucenter" options="-parameters" />
+      <module name="movie_statistics" options="-parameters" />
+      <module name="movie_ucenter" options="-parameters" />
+      <module name="service_ucenter" options="-parameters" />
+    </option>
+  </component>
+</project>
